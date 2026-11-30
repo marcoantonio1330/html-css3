@@ -19,6 +19,13 @@
             border: 1px solid black;
             padding: 10px;
         }
+
+        caption{
+            font-size: 1.5em;
+            font-weight: bold;
+            padding: 10px;
+            background-color: lightgrey;
+        }
         thead, tfoot  {/*a parte de cima da tabela */
             background-color: gray;
             color: white;
@@ -31,7 +38,9 @@
 <body>
     <h1>uso de tabelas grandes </h1>
     <!--
-            anatomia para tablas grandes 
+            ANATOMIA PARA TABELA GRNDES 
+            CAPTION = TITULO OU LEGENDA DA TABELA 
+
             thead = area de cima
               tr, td, th 
             tbody = corpo da tabela
@@ -40,15 +49,16 @@
                 tr , td th 
     -->
     <table>
+        <caption>populaçao das unidades federativas</caption>
         <thead>
             <tr>
-                <th>Estado</th>
-                <th>População</th>
+                <th scope="col">Estado</th>
+                <th scope="col" style="width: 50px;">População</th>
             </tr>
         </thead>
         <tfoot>
             <tr>
-                <th>total de habitantes </th>
+                <th scope="row">total de habitantes </th>
                 <td class="num"><strong>214 211 951</strong></td>
             </tr>
         </tfoot>
