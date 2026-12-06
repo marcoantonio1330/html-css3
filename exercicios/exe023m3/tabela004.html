@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tabelas</title>
+    <style>
+        body{
+           font-family: Arial, Helvetica, sans-serif; 
+        }
+        table{
+            border-collapse: collapse;
+
+        }
+
+        caption{
+            font-size: 1.3em;
+            font-weight: bolder;
+            padding: 10px;
+        }
+
+        th, td{
+            border: 1px solid gray;
+            padding:10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Execericios de tabelas</h1>
+    <table>
+        <caption>
+            filmes favoritos 
+        </caption>
+        <thead>
+            <tr>
+                <th scope="col">Grupos</th>
+                <th scope="col">Nomes</th>
+                <th colspan="3" scope="colgroup">Filmes</th>
+            </tr>
+        </thead>
+        <tfoot>
+            <tr>
+                <th colspan="4" scope="row">total</th>
+                <td>1000</td>
+            </tr>
+        </tfoot>
+        <tbody>
+            <tr>
+               <th rowspan="3" scope="rowgroup">Mulheres </th> 
+               <td>Ana maria santos</td>
+               <td>Alien</td>
+               <td>Rambo</td>
+               <td>Vingadores</td>
+            </tr>
+            <tr>
+                <td>Beatriz Souza</td>
+                <td>Hulk</td>
+                <td>inception</td>
+                <td>Batman</td>
+
+            </tr>
+            <tr>
+                <td>Claudia Melo</td>
+                <td>Oblivion</td>
+                <td>matrix</td>
+                <td>big hero</td>
+
+            </tr>
+            <tr>
+                <th rowspan="3" scope="rowgroup">Homens</th>
+                    <td>Bruno mendoça</td>
+                    <td>intocaveis</td>
+                    <td>amnezia</td>
+                    <td>gradiadores</td>
+            </tr>
+            <tr>
+                <td>Daniel Lorenço</td>
+                <td>wall-e</td>
+                <td>oldboy</td>
+                <td>Dangal</td>
+            </tr>
+            <tr>
+                <td>Fabiano Mota</td>
+                <td>Star wars 5 </td>
+                <td>taxi drive</td>
+                <td>toy story</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
